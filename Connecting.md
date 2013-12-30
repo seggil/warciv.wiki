@@ -7,7 +7,7 @@ The client can fetch this page, too: use the Metaserver button
 in the connection dialog.  If it never shows any results, check
 if your WWW browser is using a HTTP proxy; to make civclient
 use the same proxy, set the $http_proxy environment variable to
-http://proxyhost:proxyportnumber/ before starting civclient.
+http://proxyhost:proxyportnumber before starting civclient.
 
 When the game has started, everyone can connect as any player who \
 isn't already connected, including AI players.  Merely connecting \
