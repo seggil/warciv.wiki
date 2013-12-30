@@ -39,11 +39,11 @@ New unit default action
 
 This feature allow to give automatically some orders to the newly
 created units. You can choose this follow default actions:
-1: Idle (do nothing)
-2: Sentry
-3: Fortify
-4: Sleep
-5: Fortify or Sleep (the client choose in order to the unit)
+ 1. Idle (do nothing)
+ 2. Sentry
+ 3. Fortify
+ 4. Sleep
+ 5. Fortify or Sleep (the client choose in order to the unit)
 
 The default action is set for the next turn only by default.
 However, you can lock it in the miscellanous menu, then it will be
@@ -61,13 +61,13 @@ Delayed goto
 
 Delayed goto operates in many modes. You can choose it in Delayed
 Goto->Delayed goto mode. The 4 main modes are:
-1.) single unit - like classic goto (key 'F9')
-2.) all units of the same type - giving order to one unit gives the
+ 1. single unit - like classic goto (key 'F9')
+ 2. all units of the same type - giving order to one unit gives the
 same order to all units of the same type on the same tile (key
 'F10').
-3.) all units - giving order to one unit gives the same order to all
+ 3. all units - giving order to one unit gives the same order to all
 units on the same tile (key 'F11').
-4.) all units of the same type on the same continent - giving order
+ 4. all units of the same type on the same continent - giving order
 to one unit gives the same order to all units of the same type on
 current continent  (key 'F12').
 
@@ -230,32 +230,27 @@ are selected. When you execute a command with this units, only the
 units which pass the 2 filters would get the new order.
 
 The place mode can be:
-1. One single unit (disable the tool)
-2. A transporter (unit without tranporters are considered to be in
-the same transporter)
-3. A tile
-4. A continent
-5. Every where
+ 1. One single unit (disable the tool)
+ 2. A transporter (unit without tranporters are considered to be in the same transporter)
+ 3. A tile
+ 4. A continent
+ 5. Every where
 The unit type mode can be:
-1. One only type
-2. All types with the same move type (e.g. land units, sea units or
-air units)
-3. All types
+ 1. One only type
+ 2. All types with the same move type (e.g. land units, sea units or air units)
+ 3. All types
 
 A unit satisfy the filters if one of the inclusive filter condition
 passes and if nul exclusive filter condition pass.
 
 The different command:
-* 'shift'+'c': select all the units which enter in the mode (place +
-unit type).
-* 'shift'+'v': clear the current selection, return to the single
-unit mode.
+* 'shift'+'c': select all the units which enter in the mode (place + unit type).
+* 'shift'+'v': clear the current selection, return to the single unit mode.
 * 'shift'+'b': active (free orders) all units which enter in the
 mode (including the units which don't pass the filters selection).
 * double+LMB on one unit: select all units of the same type on the
 current map view.
-* 'shift'+LMB on one unit: add or remove this unit of the current
-selection.
+* 'shift'+LMB on one unit: add or remove this unit of the current selection.
 * 'shift'+double LMB on one unit: add all units of this tile.
 * In city dialogs: when you click on one unit, you can click on
 Add/Remove unit in focus to add or remove the unit of the current
@@ -306,23 +301,22 @@ Inclusive and exlusive filters
 ==============================
 
 Filters are applied in the following order:
-1. Mode (from Delayed goto or Multi-Selection)
-2. Inclusive filters
-3. Exclusive filters
+ 1. Mode (from Delayed goto or Multi-Selection)
+ 2. Inclusive filters
+ 3. Exclusive filters
 
 Following filters are available:
-1. All units - selects all units
-2. New units - selects units which have never moved in the game
-3. Fortified units
-4. Sentried units
-5. Veteran units
-6. Auto units - Unit which have automatic orders
-6. Idle units - units not carrying out an action (like fortifying,
+ 1. All units - selects all units
+ 2. New units - selects units which have never moved in the game
+ 3. Fortified units
+ 4. Sentried units
+ 5. Veteran units
+ 6. Auto units - Unit which have automatic orders
+ 6. Idle units - units not carrying out an action (like fortifying,
 sentried, mining, building roads etc)
-7. Units able to move - units which have more than 0 movement points
-left
-8. Military units - units able to attack
-9. Off - no unit!
+ 7. Units able to move - units which have more than 0 movement points left
+ 8. Military units - units able to attack
+ 9. Off - no unit!
 
 Automatic Executions
 ====================
@@ -333,16 +327,16 @@ value or many for them in Game->Warclient settings. There is also a
 general execution of all automatic orders checkbox.
 
 The different defined signals are:
-1. New year (when the new turn begins)
-2. Press turn done (when  your press this button)
-3. No unit Selected (when there isn't any unit to select in focus)
-4. 50% timeout
-5. 80% timeout
-6. 90% timeout
-7. 95% timeout
-8. 5 seconds before turn done
-9. Unit recieves orders (when the unit receive this type of orders)
-10. Player cancels diplomacy (when the diplomtic state with this
+ 1. New year (when the new turn begins)
+ 2. Press turn done (when  your press this button)
+ 3. No unit Selected (when there isn't any unit to select in focus)
+ 4. 50% timeout
+ 5. 80% timeout
+ 6. 90% timeout
+ 7. 95% timeout
+ 8. 5 seconds before turn done
+ 9. Unit recieves orders (when the unit receive this type of orders)
+ 10. Player cancels diplomacy (when the diplomtic state with this
 player change to war)
 
 Note that not all signals are available for all processus.
