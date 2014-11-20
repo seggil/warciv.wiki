@@ -44,16 +44,16 @@ Unit Orders:
 
 Unit Movement:
 =============
-           1: move south-west
-           2: move south
-           3: move south-east
-           4: move west
-           6: move east
-           7: move north-west
-           8: move north
-           9: move north-east
+    keypad 1: move south-west
+    keypad 2: move south
+    keypad 3: move south-east
+    keypad 4: move west
+    keypad 6: move east
+    keypad 7: move north-west
+    keypad 8: move north
+    keypad 9: move north-east
 
-           5: focus on previous unit
+    keypad 5: focus on previous unit
            w: focus on next unit (wait)
            W: wake up other units on tile
            c: center view on unit
