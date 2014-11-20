@@ -108,7 +108,8 @@ Main Map (Mouse):
                  LMB on city: Pop up city dialog
                  LMB on unit: Activate unit
           <shift>LMB on unit: Add/Remove the unit of the focus
-          double LMB on unit: Add all units of the same type visible on the current view in the focus
+          double LMB on unit: Add all units of the same type visible on
+                              the current view in the focus
     double<shift>LMB on unit: Add all units on the tile in the focus
         LMB-and-drag on unit: Goto command for unit
                          MMB: Show tile info
@@ -130,7 +131,8 @@ Area Selection mode (GTK):
     <ctrl><shift>RMB: Paste production into highlighted cities
                  RMB: Cancel Area Selection mode
 
-  The cities that become highlighted on the map, will also be highlighted in the City Report.
+  The cities that become highlighted on the map, will also be highlighted
+  in the City Report.
 
 Dialogs and Reports:
 ====================
