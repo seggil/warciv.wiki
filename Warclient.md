@@ -121,7 +121,8 @@ blocked by invisible stealth unit, order will be canceled by server
 and no units will move.
 
 You can register few delayed goto queues with 'ctrl'+'alt'+'1-3'.
-Then you can schedule many attack. For example, you can plan an
+Then you can schedule many attack. You can airlift using only 1 queue
+with using 'alt'+'ctrl'+'shift'+'1-3'. For example, you can plan an
 attack at the end of the turn, and one at the beginning of the next
 turn.
 
