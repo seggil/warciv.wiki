@@ -1,5 +1,9 @@
 Welcome to the warciv wiki!
 
+Some packages are neede for source compiling
+libtool  -- you would have configure.ac:357: error: possibly undefined macro: AC_CHECK_LIBM
+gettext-devel  -- configure.ac:192: error: possibly undefined macro: AM_LANGINFO_CODESET
+
 ./autogen.sh
 mkdir build
 cd build
