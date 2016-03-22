@@ -14,4 +14,4 @@ into swamp at least three of eight adjoining squares must be land.
 Load the engineers on a transport to move them on the right place on the 
 ocean. The new swamp will have a river if built adjacent to some river 
 square's single mouth.
-![warciv](http://imgbox.com/e7nL3eYY)
+![warciv](http://9.t.imgbox.com/e7nL3eYY.png)
