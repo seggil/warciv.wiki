@@ -6,12 +6,17 @@ population.
 The net benefit of a square for your city depends on your government
 type as well as city improvements and wonders.
 
-Only engineers can directly transform land, with the results detailed in
+Workers can transform tree tile to plain and swamp to grass.
+
+Engineers can directly transform land, with the results detailed in
 the catalogue below.
 For transforming swamp to ocean, one of the eight 
-adjoining squares must be ocean already. To allow transforming ocean 
-into swamp at least three of eight adjoining squares must be land. 
-Load the engineers on a transport to move them on the right place on the 
-ocean. The new swamp will have a river if built adjacent to some river 
+adjoining squares must be ocean already. 
+
+For transforming ocean into swamp at least three of eight adjoining 
+squares must be land. Load the engineers on a transport to move them 
+on the right place on the ocean. 
+The new swamp will have a river if built adjacent to some river 
 square's single mouth.
-![warciv](http://i.imgbox.com/e7nL3eYY.png)
+
+![warciv](http://i.imgbox.com/aodNairx.png)
